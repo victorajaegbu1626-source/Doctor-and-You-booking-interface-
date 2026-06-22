@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor & U - Healthcare Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2 class="logo">Doctor & U</h2>
+
+        <ul class="menu">
+            <li class="active"><i class="fa fa-home"></i> Dashboard</li>
+            <li><i class="fa fa-user-doctor"></i> Doctors</li>
+            <li><i class="fa fa-calendar"></i> Appointments</li>
+            <li><i class="fa fa-file"></i> Records</li>
+            <li><i class="fa fa-gear"></i> Settings</li>
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div>
+                <h1>Welcome Back 👋</h1>
+                <p>Book your appointment with top specialists</p>
+            </div>
+
+        </header>
+
+        <!-- DOCTORS SECTION -->
+        <section class="doctors">
+
+            <h2>Available Doctors</h2>
+
+            <div class="doctor-grid">
+
+                <div class="doctor-card">
+                    <h3>Dr. Sarah Chen</h3>
+                    <p>Specialty: Cardiologist</p>
+                    <p>Qualification: MBBS, MD</p>
+                    <p>Experience: 12 Years</p>
+                    <p>Fee: ₦15,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. James Wilson</h3>
+                    <p>Specialty: Neurologist</p>
+                    <p>Qualification: MBBS, DM</p>
+                    <p>Experience: 15 Years</p>
+                    <p>Fee: ₦18,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. Anita Patel</h3>
+                    <p>Specialty: Dermatologist</p>
+                    <p>Qualification: MBBS, DDVL</p>
+                    <p>Experience: 10 Years</p>
+                    <p>Fee: ₦12,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. Michael Brown</h3>
+                    <p>Specialty: Orthopedic</p>
+                    <p>Qualification: MBBS, MS</p>
+                    <p>Experience: 18 Years</p>
+                    <p>Fee: ₦20,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. Grace Johnson</h3>
+                    <p>Specialty: Pediatrician</p>
+                    <p>Qualification: MBBS, MD</p>
+                    <p>Experience: 9 Years</p>
+                    <p>Fee: ₦10,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. David Lee</h3>
+                    <p>Specialty: General Physician</p>
+                    <p>Qualification: MBBS</p>
+                    <p>Experience: 14 Years</p>
+                    <p>Fee: ₦8,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. Linda Green</h3>
+                    <p>Specialty: Gynecologist</p>
+                    <p>Qualification: MBBS, MS</p>
+                    <p>Experience: 16 Years</p>
+                    <p>Fee: ₦17,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="doctor-card">
+                    <h3>Dr. Robert Smith</h3>
+                    <p>Specialty: Surgeon</p>
+                    <p>Qualification: MBBS, FRCS</p>
+                    <p>Experience: 20 Years</p>
+                    <p>Fee: ₦25,000</p>
+                    <span class="available">Available</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BOOKING SECTION -->
+        <section class="booking">
+
+            <!-- FORM -->
+            <div class="form-box">
+
+                <h2>Book Appointment</h2>
+
+                <form id="appointmentForm">
+
+                    <input type="text" id="name" placeholder="Full Name" required>
+
+                    <input type="email" id="email" placeholder="Email Address" required>
+
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+
+                    <select id="doctor" required>
+                        <option value="">Select Doctor</option>
+                        <option>Dr. Sarah Chen</option>
+                        <option>Dr. James Wilson</option>
+                        <option>Dr. Anita Patel</option>
+                        <option>Dr. Michael Brown</option>
+                        <option>Dr. Grace Johnson</option>
+                        <option>Dr. David Lee</option>
+                        <option>Dr. Linda Green</option>
+                        <option>Dr. Robert Smith</option>
+                    </select>
+
+                    <input type="date" id="date" required>
+
+                    <select id="time" required>
+                        <option value="">Select Time</option>
+                        <option>09:00 AM</option>
+                        <option>10:00 AM</option>
+                        <option>11:00 AM</option>
+                        <option>01:00 PM</option>
+                        <option>03:00 PM</option>
+                        <option>04:00 PM</option>
+                    </select>
+
+                    <textarea id="purpose" placeholder="Purpose of visit" required></textarea>
+
+                    <button type="submit">Book Appointment</button>
+
+                </form>
+
+            </div>
+
+            <!-- RECORDS -->
+            <div class="records">
+
+                <h2>Appointment Records</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Doctor</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recordsBody"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
